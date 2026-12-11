@@ -80,13 +80,18 @@ export function Portifolio() {
                   </h1>
                   <h2 className="text-xl font-semibold text-muted-foreground">
                     {isPortuguese
-                      ? "Backend Software Engineer | Java | Microsservi\u00E7os"
-                      : "Backend Software Engineer | Java | Microservices"}
+                      ? "Software Engineer | Java | Microsservi\u00E7os | IA Aplicada"
+                      : "Software Engineer | Java | Microservices | Applied AI"}
                   </h2>
                   <p className="max-w-600px text-muted-foreground md:text-l">
                     {isPortuguese
-                      ? "Desenvolvedor backend com foco em Java e arquitetura de microsservi\u00E7os, atuando atualmente em produtos globais da Michelin Connected Fleet (Sascar) em parceria com a Meta, com impacto em opera\u00E7\u00F5es nas Am\u00E9ricas e Europa. Trabalho com APIs REST, integra\u00E7\u00E3o entre servi\u00E7os, mensageria com Kafka e autentica\u00E7\u00E3o e autoriza\u00E7\u00E3o com Keycloak, aplicando OAuth2, OpenID Connect e JWT. No dia a dia, uso Spring Boot, PostgreSQL e OpenShift para evoluir solu\u00E7\u00F5es com foco em escalabilidade, resili\u00EAncia, seguran\u00E7a e confiabilidade operacional."
-                      : "Backend engineer focused on Java and microservices architecture, currently working on global Michelin Connected Fleet (Sascar) products in partnership with Meta, supporting operations across the Americas and Europe. I build REST APIs, service-to-service integrations, Kafka-based event flows, and authentication and authorization with Keycloak using OAuth2, OpenID Connect, and JWT. My day-to-day stack includes Spring Boot, PostgreSQL, and OpenShift to evolve solutions with a strong focus on scalability, resiliency, security, and operational reliability."}
+                      ? "Desenvolvedor backend com foco em Java e arquitetura de microsservi\u00E7os, atuando atualmente em produtos globais da Michelin Connected Fleet (Sascar) em parceria com a Meta, com impacto em opera\u00E7\u00F5es nas Am\u00E9ricas e Europa. Trabalho com APIs REST, integra\u00E7\u00E3o entre servi\u00E7os, mensageria com Kafka e autentica\u00E7\u00E3o e autoriza\u00E7\u00E3o com Keycloak, aplicando OAuth2, OpenID Connect e JWT, sobre Spring Boot, PostgreSQL e OpenShift."
+                      : "Backend engineer focused on Java and microservices architecture, currently working on global Michelin Connected Fleet (Sascar) products in partnership with Meta, supporting operations across the Americas and Europe. I build REST APIs, service-to-service integrations, Kafka-based event flows, and authentication and authorization with Keycloak using OAuth2, OpenID Connect, and JWT, on top of Spring Boot, PostgreSQL, and OpenShift."}
+                  </p>
+                  <p className="max-w-600px text-muted-foreground md:text-l">
+                    {isPortuguese
+                      ? "Em Intelig\u00EAncia Artificial, treino e otimizo agentes com Reinforcement Learning e Bayesian Optimization em simula\u00E7\u00E3o f\u00EDsica e construo aplica\u00E7\u00F5es com LLMs usando RAG e busca sem\u00E2ntica. Estudante de Engenharia de Software na UnB, com conclus\u00E3o prevista para julho de 2027."
+                      : "In Artificial Intelligence, I train and optimize agents with Reinforcement Learning and Bayesian Optimization in physics simulation, and I build LLM applications with RAG and semantic search. Software Engineering student at the University of Bras\u00EDlia (UnB), graduating in July 2027."}
                   </p>
                 </div>
               </div>
@@ -113,12 +118,230 @@ export function Portifolio() {
                 </h2>
                 <p className="max-w-900px text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
                   {isPortuguese
-                    ? "Projetos que demonstram experi\u00EAncia em backend, integra\u00E7\u00E3o entre servi\u00E7os, seguran\u00E7a e sistemas distribu\u00EDdos."
-                    : "Projects that highlight backend engineering, service integration, security, and distributed systems experience."}
+                    ? "Projetos que demonstram experi\u00EAncia em intelig\u00EAncia artificial, engenharia de dados, backend, seguran\u00E7a e sistemas distribu\u00EDdos."
+                    : "Projects that highlight experience in artificial intelligence, data engineering, backend, security, and distributed systems."}
                 </p>
               </div>
             </div>
             <div className="mx-auto grid max-w-7xl items-start gap-6 py-12 grid-cols-[repeat(auto-fit,minmax(360px,1fr))]">
+              <Card>
+                <CardHeader>
+                  <img
+                    src="/sumo-ia.png"
+                    width="550"
+                    height="310"
+                    alt={
+                      isPortuguese
+                        ? "Robô de Sumô Autônomo: IA, otimização e simulação física"
+                        : "Autonomous Sumo Robot: AI, optimization, and physics simulation"
+                    }
+                    draggable="false"
+                    className="mx-auto aspect-video overflow-hidden rounded-t-xl object-cover object-center"
+                  />
+                </CardHeader>
+                <CardContent className="space-y-2">
+                  <div>
+                    <h3 className="text-xl font-bold">
+                      {isPortuguese
+                        ? "Robô de Sumô Autônomo (UnB): IA e Otimização"
+                        : "Autonomous Sumo Robot (UnB): AI and Optimization"}
+                    </h3>
+                    <p className="text-muted-foreground">
+                      {isPortuguese
+                        ? "Estratégias de combate de um robô de 3 kg treinadas em simulação física (MuJoCo) e embarcadas em ESP32. Otimização de 6 módulos de estratégia com Bayesian Optimization e CMA-ES contra 5 adversários, agentes de Reinforcement Learning com self-play (PPO e DQN, 1,6M de passos) e programação genética de árvores de comportamento. O controle final vence de 52,5% a 90% das partidas; estimação de estado com Filtro de Kalman Estendido e ganho de até 120% em simulações por segundo."
+                        : "Combat strategies for a 3 kg robot trained in physics simulation (MuJoCo) and deployed to an ESP32. Optimized 6 strategy modules with Bayesian Optimization and CMA-ES against 5 opponents, trained Reinforcement Learning agents with self-play (PPO and DQN, 1.6M steps), and evolved behavior trees with genetic programming. The final controller wins 52.5% to 90% of matches; state estimation with an Extended Kalman Filter and up to 120% more simulations per second."}
+                    </p>
+                  </div>
+                  <div className="flex gap-2 flex-wrap">
+                    <Badge>Python</Badge>
+                    <Badge>Reinforcement Learning</Badge>
+                    <Badge>PPO</Badge>
+                    <Badge>DQN</Badge>
+                    <Badge>Bayesian Optimization</Badge>
+                    <Badge>CMA-ES</Badge>
+                    <Badge>PyTorch</Badge>
+                    <Badge>scikit-optimize</Badge>
+                    <Badge>MuJoCo</Badge>
+                    <Badge>EKF</Badge>
+                    <Badge>C++</Badge>
+                    <Badge>ESP32</Badge>
+                  </div>
+                  <div className="flex gap-2">
+                    <div className="inline-flex h-8 items-center justify-center rounded-md border border-input bg-background px-4 text-sm font-medium shadow-sm transition-colors hover:bg-accent hover:text-accent-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50">
+                      {isPortuguese ? "Projeto Acadêmico" : "Academic Project"}
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+
+              <Card>
+                <CardHeader>
+                  <img
+                    src="/portifolio-ia.png"
+                    width="550"
+                    height="310"
+                    alt={
+                      isPortuguese
+                        ? "Portfólio de Inteligência Artificial"
+                        : "Artificial Intelligence Portfolio"
+                    }
+                    draggable="false"
+                    className="mx-auto aspect-video overflow-hidden rounded-t-xl object-cover object-center"
+                  />
+                </CardHeader>
+                <CardContent className="space-y-2">
+                  <div>
+                    <h3 className="text-xl font-bold">
+                      {isPortuguese
+                        ? "Portfólio de Inteligência Artificial (UnB)"
+                        : "Artificial Intelligence Portfolio (UnB)"}
+                    </h3>
+                    <p className="text-muted-foreground">
+                      {isPortuguese
+                        ? "13 projetos em Python implementados majoritariamente do zero, com experimentos reproduzíveis e relatório técnico. A* no alinhamento de DNA com até 54% menos nós expandidos que UCS, busca local que gera layout de teclado 56% melhor que o QWERTY, CSP com MAC+MRV resolvendo cruzadinhas em 169 nós contra 65.546 do backtracking e agente lógico (DPLL) com 98% de vitórias no Campo Minado. Inclui redes bayesianas, HMM, filtro de Kalman, aprendizado supervisionado, não supervisionado, por reforço e deep learning."
+                        : "13 Python projects implemented mostly from scratch, with reproducible experiments and technical reports. A* for DNA alignment with up to 54% fewer expanded nodes than UCS, local search producing a keyboard layout 56% better than QWERTY, CSP with MAC+MRV solving crosswords in 169 nodes versus 65,546 for backtracking, and a logical agent (DPLL) winning 98% of Minesweeper games. Also covers Bayesian networks, HMMs, Kalman filters, and supervised, unsupervised, reinforcement, and deep learning."}
+                    </p>
+                  </div>
+                  <div className="flex gap-2 flex-wrap">
+                    <Badge>Python</Badge>
+                    <Badge>NumPy</Badge>
+                    <Badge>A*</Badge>
+                    <Badge>CSP</Badge>
+                    <Badge>Genetic Algorithms</Badge>
+                    <Badge>DPLL</Badge>
+                    <Badge>Bayesian Networks</Badge>
+                    <Badge>HMM</Badge>
+                    <Badge>Kalman Filter</Badge>
+                    <Badge>Machine Learning</Badge>
+                    <Badge>Deep Learning</Badge>
+                  </div>
+                  <div className="flex gap-2">
+                    <Link
+                      href="https://github.com/fsousac/portifolio-IA"
+                      target="_blank"
+                      className="inline-flex h-8 items-center justify-center rounded-md bg-primary px-4 text-sm font-medium text-primary-foreground shadow transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50"
+                      prefetch={false}
+                    >
+                      GitHub
+                    </Link>
+                  </div>
+                </CardContent>
+              </Card>
+
+              <Card>
+                <CardHeader>
+                  <img
+                    src="/observatorio-unb.png"
+                    width="550"
+                    height="310"
+                    alt={
+                      isPortuguese
+                        ? "Observatório de Retenção, Formatura e Evasão da UnB"
+                        : "UnB Retention, Graduation, and Dropout Observatory"
+                    }
+                    draggable="false"
+                    className="mx-auto aspect-video overflow-hidden rounded-t-xl object-cover object-center"
+                  />
+                </CardHeader>
+                <CardContent className="space-y-2">
+                  <div>
+                    <h3 className="text-xl font-bold">
+                      {isPortuguese
+                        ? "Observatório UnB: Dados e Assistente com RAG"
+                        : "UnB Observatory: Data and RAG Assistant"}
+                    </h3>
+                    <p className="text-muted-foreground">
+                      {isPortuguese
+                        ? "Plataforma de dados em equipe sobre 152.680 vínculos de graduação (dados abertos da UnB e INEP), com arquitetura medalhão, CDC com Debezium e Kafka e lago analítico em Delta Lake. Integrei o SIGAA ao pipeline com atualização mensal automatizada, desenvolvi o assistente de perguntas com LLM e RAG sobre busca semântica (pgvector com HNSW) e implementei controles de qualidade e privacidade (LGPD) em CI."
+                        : "Team data platform covering 152,680 undergraduate enrollments (UnB open data and INEP), with a medallion architecture, CDC with Debezium and Kafka, and an analytical lake on Delta Lake. I integrated SIGAA into the pipeline with automated monthly refresh, built the LLM question-answering assistant with RAG over semantic search (pgvector with HNSW), and added data quality and privacy (LGPD) checks in CI."}
+                    </p>
+                  </div>
+                  <div className="flex gap-2 flex-wrap">
+                    <Badge>Python</Badge>
+                    <Badge>LLM</Badge>
+                    <Badge>RAG</Badge>
+                    <Badge>pgvector</Badge>
+                    <Badge>Embeddings</Badge>
+                    <Badge>PostgreSQL</Badge>
+                    <Badge>Delta Lake</Badge>
+                    <Badge>Kafka</Badge>
+                    <Badge>Debezium</Badge>
+                    <Badge>Streamlit</Badge>
+                    <Badge>GitHub Actions</Badge>
+                  </div>
+                  <div className="flex gap-2">
+                    <Link
+                      href="https://github.com/Observatorio-UnB/observatorio-unb"
+                      target="_blank"
+                      className="inline-flex h-8 items-center justify-center rounded-md bg-primary px-4 text-sm font-medium text-primary-foreground shadow transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50"
+                      prefetch={false}
+                    >
+                      GitHub
+                    </Link>
+                  </div>
+                </CardContent>
+              </Card>
+
+              <Card>
+                <CardHeader>
+                  <img
+                    src="/dragg.png"
+                    width="550"
+                    height="310"
+                    alt={
+                      isPortuguese
+                        ? "Dragg - App open-source de finanças pessoais"
+                        : "Dragg - Open-source personal finance app"
+                    }
+                    draggable="false"
+                    className="mx-auto aspect-video overflow-hidden rounded-t-xl object-cover object-center"
+                  />
+                </CardHeader>
+                <CardContent className="space-y-2">
+                  <div>
+                    <h3 className="text-xl font-bold">
+                      {isPortuguese
+                        ? "Dragg - Finanças Pessoais Open-Source"
+                        : "Dragg - Open-Source Personal Finance"}
+                    </h3>
+                    <p className="text-muted-foreground">
+                      {isPortuguese
+                        ? "App open-source para controle de receitas, despesas, orçamentos, metas e relatórios, com dashboard responsivo e regra 50/30/20. Autenticação com Supabase Auth e isolamento de dados por usuário com Row Level Security, CI no GitHub Actions com testes unitários e E2E e análise de segurança com CodeQL."
+                        : "Open-source app to track income, expenses, budgets, goals, and reports, with a responsive dashboard and the 50/30/20 rule. Authentication with Supabase Auth and per-user data isolation through Row Level Security, CI on GitHub Actions with unit and E2E tests, and security analysis with CodeQL."}
+                    </p>
+                  </div>
+                  <div className="flex gap-2 flex-wrap">
+                    <Badge>Next.js</Badge>
+                    <Badge>React</Badge>
+                    <Badge>TypeScript</Badge>
+                    <Badge>Supabase</Badge>
+                    <Badge>PostgreSQL</Badge>
+                    <Badge>Tailwind CSS</Badge>
+                    <Badge>Vitest</Badge>
+                    <Badge>Playwright</Badge>
+                    <Badge>CodeQL</Badge>
+                  </div>
+                  <div className="flex gap-2">
+                    <Link
+                      href="https://dragg-finance.vercel.app"
+                      target="_blank"
+                      className="inline-flex h-8 items-center justify-center rounded-md bg-primary px-4 text-sm font-medium text-primary-foreground shadow transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50"
+                      prefetch={false}
+                    >
+                      Preview
+                    </Link>
+                    <Link
+                      href="https://github.com/fsousac/Dragg"
+                      target="_blank"
+                      className="inline-flex h-8 items-center justify-center rounded-md border border-input bg-background px-4 text-sm font-medium shadow-sm transition-colors hover:bg-accent hover:text-accent-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50"
+                      prefetch={false}
+                    >
+                      GitHub
+                    </Link>
+                  </div>
+                </CardContent>
+              </Card>
+
               <Card>
                 <CardHeader>
                   <img
@@ -143,8 +366,8 @@ export function Portifolio() {
                     </h3>
                     <p className="text-muted-foreground">
                       {isPortuguese
-                        ? "Desenvolvimento do sistema de pesquisa textual utilizando Java, Spring Framework e Kotlin. Atua\u00E7\u00E3o em testes unit\u00E1rios, integra\u00E7\u00E3o com frontend Angular, otimiza\u00E7\u00E3o de pipelines CI/CD e uso de Elasticsearch, Solr, Oracle e PostgreSQL em ambiente corporativo de alta criticidade."
-                        : "Development of a text search platform using Java, Spring Framework, and Kotlin. Worked on unit tests, Angular frontend integration, CI/CD pipeline optimization, and search architecture with Elasticsearch, Solr, Oracle, and PostgreSQL in a high-criticality enterprise environment."}
+                        ? "Desenvolvimento do sistema de pesquisa textual utilizando Java, Spring Framework e Kotlin, com pipelines de ETL para carga de dados em Oracle e servi\u00E7os batch e streaming de an\u00E1lise e refino indexados em Elasticsearch e Solr. Integra\u00E7\u00E3o de IA conversacional (API da OpenAI) a aplica\u00E7\u00F5es institucionais, mais de 95% de cobertura de testes com JUnit, frontend Angular e pipelines CI/CD em ambiente corporativo de alta criticidade."
+                        : "Development of a text search platform using Java, Spring Framework, and Kotlin, with ETL pipelines loading data into Oracle and batch and streaming services for analysis and refinement indexed in Elasticsearch and Solr. Integrated conversational AI (OpenAI API) into institutional applications, reached over 95% test coverage with JUnit, and worked on the Angular frontend and CI/CD pipelines in a high-criticality enterprise environment."}
                     </p>
                   </div>
                   <div className="flex gap-2 flex-wrap">
@@ -157,6 +380,8 @@ export function Portifolio() {
                     <Badge>Solr</Badge>
                     <Badge>Oracle</Badge>
                     <Badge>PostgreSQL</Badge>
+                    <Badge>ETL</Badge>
+                    <Badge>OpenAI API</Badge>
                     <Badge>CI/CD</Badge>
                   </div>
                   <div className="flex gap-2">
@@ -592,12 +817,49 @@ export function Portifolio() {
                 </h2>
                 <p className="max-w-900px text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
                   {isPortuguese
-                    ? "Tenho um conjunto diversificado de habilidades que me permitem construir aplica\u00E7\u00F5es web de alta qualidade, escal\u00E1veis e amig\u00E1veis ao usu\u00E1rio."
-                    : "I have a diverse set of skills that allow me to build high-quality, scalable, and user-friendly web applications."}
+                    ? "Tenho um conjunto diversificado de habilidades que me permitem construir aplica\u00E7\u00F5es escal\u00E1veis e solu\u00E7\u00F5es de intelig\u00EAncia artificial de alta qualidade."
+                    : "I have a diverse set of skills that allow me to build high-quality, scalable applications and artificial intelligence solutions."}
                 </p>
               </div>
             </div>
-            <div className="mx-auto grid max-w-7xl items-start gap-6 py-12 md:grid-cols-2 xl:grid-cols-4 xl:gap-8">
+            <div className="mx-auto grid max-w-7xl items-start gap-6 py-12 md:grid-cols-2 xl:grid-cols-3 xl:gap-8">
+              <Card>
+                <CardContent className="space-y-2">
+                  <div className="flex items-center gap-2 pt-4">
+                    <SparklesIcon className="w-6 h-6 text-primary" />
+                    <h3 className="text-xl font-bold">
+                      {isPortuguese
+                        ? "IA e Machine Learning"
+                        : "AI & Machine Learning"}
+                    </h3>
+                  </div>
+                  <p className="text-muted-foreground">
+                    {isPortuguese
+                      ? "Treino e otimiza\u00E7\u00E3o de agentes, modelos de aprendizado de m\u00E1quina e aplica\u00E7\u00F5es com LLMs, RAG e busca sem\u00E2ntica."
+                      : "Training and optimizing agents, machine learning models, and LLM applications with RAG and semantic search."}
+                  </p>
+                  <div className="flex gap-2 flex-wrap">
+                    <Badge>Reinforcement Learning</Badge>
+                    <Badge>PPO</Badge>
+                    <Badge>DQN</Badge>
+                    <Badge>Bayesian Optimization</Badge>
+                    <Badge>CMA-ES</Badge>
+                    <Badge>PyTorch</Badge>
+                    <Badge>TensorFlow</Badge>
+                    <Badge>scikit-learn</Badge>
+                    <Badge>Hugging Face</Badge>
+                    <Badge>MuJoCo</Badge>
+                    <Badge>LLMs</Badge>
+                    <Badge>RAG</Badge>
+                    <Badge>Embeddings</Badge>
+                    <Badge>LangChain</Badge>
+                    <Badge>OpenAI API</Badge>
+                    <Badge>Anthropic API</Badge>
+                    <Badge>Bayesian Networks</Badge>
+                    <Badge>Kalman Filter</Badge>
+                  </div>
+                </CardContent>
+              </Card>
               <Card>
                 <CardContent className="space-y-2">
                   <div className="flex items-center gap-2 pt-4">
@@ -686,6 +948,11 @@ export function Portifolio() {
                     <Badge>PL/SQL</Badge>
                     <Badge>MQTT</Badge>
                     <Badge>Event-Driven Architecture</Badge>
+                    <Badge>ETL</Badge>
+                    <Badge>Batch & Streaming</Badge>
+                    <Badge>Debezium (CDC)</Badge>
+                    <Badge>Delta Lake</Badge>
+                    <Badge>pgvector</Badge>
                   </div>
                 </CardContent>
               </Card>
@@ -802,6 +1069,27 @@ function CodeIcon(props: any) {
     >
       <polyline points="16 18 22 12 16 6" />
       <polyline points="8 6 2 12 8 18" />
+    </svg>
+  );
+}
+
+function SparklesIcon(props: any) {
+  return (
+    <svg
+      {...props}
+      xmlns="http://www.w3.org/2000/svg"
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path d="M12 3l1.9 5.8L19.7 10.7 13.9 12.6 12 18.4 10.1 12.6 4.3 10.7 10.1 8.8z" />
+      <path d="M19 3v4" />
+      <path d="M21 5h-4" />
     </svg>
   );
 }
